@@ -1,2 +1,2 @@
-# Welcome to the Discord-Bot-Beta wiki!
+# Welcome to the Discord Bot Beta wiki!
 
