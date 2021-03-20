@@ -1,3 +1,1 @@
-## ©2021 kittypickles9982
-
-Licenced under the MIT license
+## ©2021 Killian Wildrick
